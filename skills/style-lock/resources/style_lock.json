@@ -1,0 +1,50 @@
+{
+  "frame": { "w": 1080, "h": 1920, "fps": 30, "export_scale_2k": 1.3333 },
+  "ink": {
+    "world": "#0B0A0C", "world_px_near": 5.1, "world_px_far": 3.3,
+    "character": "#241726", "character_thicker_on_shadow_side": true,
+    "no_line_on_wall_floor_joins": true
+  },
+  "character": {
+    "design_canvas": [600, 1000], "soles_y": 975,
+    "head_h_over_w": 0.94, "adult_head_heights": 3.5, "legs_head_heights": 1.4,
+    "limb_width_of_head": 0.055, "eye_gap_of_head": 0.26,
+    "face_brightness": 0.93, "blush": false, "eye_highlight": false,
+    "expressions": ["neutral","happy","nervous","shocked","shouting","confused",
+                    "smug","deadpan","sad","angry","thinking","laughing","crying","sly"],
+    "walk_bob_pct": [3,7], "lean_deg": [1,7], "stride_m": 0.8,
+    "blink_every_s": [0.5,2.3], "blink_frames": 4,
+    "contact_shadow_opacity": 0.5, "micro_motion": ["breathing","shoulder_bob","eye_twitch"]
+  },
+  "light": {
+    "day":    { "az": 75, "el": 48, "sky_top": "#3E7FD2", "horizon": "#B8D0EC",
+                "shade_rgb": [0.30,0.29,0.36], "sat": 1.08, "fog_m": [25,300] },
+    "golden": { "az": 6, "el": 7, "key": "#FFB36B", "key_mult": 1.5,
+                "shade_facade": "#444380", "sky_top": "#FFC47C", "horizon": "#8A6F8A",
+                "sun_disc": "#FFCF9E", "fog_m": [50,360] },
+    "pivot_to_cool_at_beat": "you_see", "shadows_never_pure_black": true
+  },
+  "interior_palette_from_user_frame": {
+    "wall": "#F0C420", "wall_lit": "#F7D34A", "wall_shade": "#C99A1E",
+    "chair_coral": "#E85D5D", "chair_teal": "#2AA79B",
+    "floor_cream": "#F2EFE6", "terrazzo_chips": ["#E4574F","#2FA79B","#E9B93B","#274060"],
+    "ceiling": "#F7F7F5", "ceiling_grid": "#D8D8D2", "door_frame": "#1F3A5F",
+    "hair": "#7A4A21", "hair_highlight": "#9C6B35", "suit_navy": "#2E3F66",
+    "tie_orange": "#F5A623", "skin_paper": "#FFFDF7"
+  },
+  "camera": {
+    "glide_frames": [18,40], "ease": "smootherstep", "peak_px_per_frame_720p": 25,
+    "hold_creep_pct_per_frame": [0.15,0.35], "punch_word_creep": 0.6,
+    "roll_deg": [4,5], "kick_decay_frames": 7, "hard_cut_only_on_big_jumps": true,
+    "white_flash_after_hook": true, "foreground_props_shot_ratio": 0.33
+  },
+  "dof": { "c_inf_px_at_1080": {"cu": [12,16], "ms": [10,12], "wide": 0},
+           "focus": "eyes_of_front_row", "screen_time_ratio": 0.33 },
+  "post": { "order": ["ink","lens_pre","lens_main","bloom","neutral_tonemap","grade"],
+            "bloom_thr": 1.0, "bloom_int": 0.5, "msaa": 4, "film_grain": false },
+  "script": { "target_s": "measure_from_approved_narration", "words_per_s_estimate": 3.8 },
+  "captions": { "words_per_card": 1, "fill": "#FFFFFF", "outline": "#000000",
+                "outline_px_at_1080": 5, "font": "Segoe UI", "font_px_at_1080": 84,
+                "bottom_px_at_1080": 210, "background": "none", "sync": "word" },
+  "negative": "pure black shadows, green dominant palette, realistic anatomy, 3D shaded characters, anime style, film grain, handheld shake, static hold over 4 frames, lemon yellow lit faces, lavender lit faces, blush, eye highlights, watermark, text artifacts"
+}

@@ -1,0 +1,9 @@
+{
+  "cues": [
+    {"id":"seed","line_id":1,"phrase":"một hạt","visual_action":"Hạt rơi vào chậu."},
+    {"id":"water","line_id":1,"phrase":"tưới nước","visual_action":"Giọt nước rơi, đất sẫm màu."},
+    {"id":"morning","line_id":2,"phrase":"Vài ngày sau","visual_action":"Chuyển sang góc cửa sổ buổi sáng."},
+    {"id":"sprout","line_id":2,"phrase":"mầm xanh nhú lên","visual_action":"Mầm cao dần, hai lá mở ra."},
+    {"id":"lean","line_id":2,"phrase":"vươn về phía cửa sổ","visual_action":"Mầm nghiêng về nguồn sáng."}
+  ]
+}

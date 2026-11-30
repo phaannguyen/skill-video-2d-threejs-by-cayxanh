@@ -1,0 +1,13 @@
+interface:
+  display_name: Toon Shorts Studio
+  short_description: Dựng short Three.js và lồng tiếng Việt
+  default_prompt: Dùng $toon-shorts-studio để dựng video dọc từ kịch bản này.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

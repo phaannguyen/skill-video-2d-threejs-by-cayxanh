@@ -1,0 +1,17 @@
+{
+  "name": "toon-shorts-project",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "still": "remotion still src/index.jsx Main",
+    "render": "remotion render src/index.jsx Main"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.5.0",
+    "@remotion/cli": "4.0.545",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.545",
+    "three": "0.187.0"
+  }
+}
